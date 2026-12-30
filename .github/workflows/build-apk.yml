@@ -15,7 +15,7 @@ jobs:
       - name: Unzip the app folder
         run: unzip -o VITZ_DRIVE*.zip 'app/*'
 
-            - name: Fix weather type
+      - name: Fix weather type
         run: |
           sed -i 's/mutableStateOf(WeatherClient.WeatherState.Unavailable)/mutableStateOf<WeatherClient.WeatherState>(WeatherClient.WeatherState.Unavailable)/' app/src/main/java/com/vitzdrive/launcher/MainActivity.kt
 
