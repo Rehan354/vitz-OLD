@@ -11,6 +11,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        
+      - name: Unzip the app folder
+        run: unzip -o VITZ_DRIVE*.zip 'app/*'
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
